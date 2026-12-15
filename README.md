@@ -6,10 +6,16 @@ A standalone Counter-Strike 2 config that gives the last pressed movement key pr
 
 1. On GitHub, choose **Code → Download ZIP** and extract it, or open [`nullbinds.cfg`](nullbinds.cfg) and download the raw file.
 2. Copy `nullbinds.cfg` into `steamapps/common/Counter-Strike Global Offensive/game/csgo/cfg` in your Steam library. To find the install folder, right-click **Counter-Strike 2** in Steam and choose **Manage → Browse local files**.
-3. In Steam, open **Counter-Strike 2 → Properties → General → Launch Options** and add `+exec nullbinds`. If you already load a personal config at startup, put `exec nullbinds` at the end of that config instead.
+3. For automatic loading, add `exec nullbinds` to `autoexec.cfg` in the same folder. Create the file if needed. You can also use `+exec nullbinds` in Steam under **Counter-Strike 2 → Properties → General → Launch Options**.
 4. Launch CS2. To load it in a session that's already open, run `exec nullbinds` in the developer console from the main menu.
 
 This replaces your WASD movement bindings and sets CS2's forward and side joystick sensitivity values to `1`, as in CSAFAP. To uninstall, remove the startup command and reassign your movement keys in CS2's **Keyboard / Mouse** settings.
+
+## Check that it works
+
+Enable **Developer Console (~)** under **Settings → Game**, then open the console and look for `[CS2 Null Binds] Config loaded`. Run `exec nullbinds` from the main menu to print the message again.
+
+To test the binds, join a private practice map. Hold A, press and hold D, then release D while keeping A held. You should move left, then right, then left again. Repeat with W and S to check forward and backward movement.
 
 ## Matchmaking rules
 
